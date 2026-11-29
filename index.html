@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="images/favicon.png">
+<title>ZAIQA | Chaat, tangy and made fresh</title>
+<meta name="description" content="ZAIQA chaat. Order Single Katori, Social Bowl or Family Bowl on WhatsApp.">
+<link rel="preload" href="fonts/holly-berry-pop.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="chilli" viewBox="0 0 64 64"><path d="M14 14C34 8 56 24 52 48c-2 8-10 6-10-2 0-14-12-22-28-24Z M14 14L8 8"/></symbol>
+    <symbol id="leaf" viewBox="0 0 64 64"><path d="M8 56C8 24 30 8 56 8c0 28-20 48-48 48Z M8 56L40 24"/></symbol>
+    <symbol id="sparkle" viewBox="0 0 64 64"><path d="M32 6l6 20 20 6-20 6-6 20-6-20-20-6 20-6Z"/></symbol>
+    <symbol id="swirl" viewBox="0 0 64 64"><path d="M32 32a4 4 0 1 1 8 0 10 10 0 1 1-20 0 16 16 0 1 1 32 0 22 22 0 1 1-44 0"/></symbol>
+    <symbol id="ring" viewBox="0 0 64 64"><circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="15"/><circle cx="32" cy="32" r="6"/></symbol>
+    <symbol id="lime" viewBox="0 0 64 64"><path d="M6 42a26 26 0 0 1 52 0Z M32 42V18 M32 42L14 26 M32 42l18-16"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+<a class="logo" href="#home" aria-label="ZAIQA"><img class="logo-img" src="images/logo.png" alt="ZAIQA"></a>
+  <nav>
+    <a href="#menu">Menu</a><a href="#how">How to order</a><a href="#info">Delivery</a><a href="#reviews">Reviews</a><a href="#channel">Updates</a>
+  </nav>
+  <a class="btn btn-sm" href="#menu">Order</a>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <svg class="doodle d1 float"><use href="#chilli"/></svg>
+    <svg class="doodle d2 spin"><use href="#sparkle"/></svg>
+    <svg class="doodle d3 float"><use href="#leaf"/></svg>
+    <div class="hero-text">
+      <p class="tag" data-t="hero.tagline"></p>
+      <h1 id="title" aria-label="Zaiqa"></h1>
+      <p class="sub" data-t="hero.subtitle"></p>
+      <a class="btn" href="#menu"><span data-t="hero.button"></span></a>
+    </div>
+    <div class="hero-pic">
+      <div class="arch"><img id="heroImg" alt="A bowl of ZAIQA chaat"></div>
+      <svg class="badge" viewBox="0 0 120 120" aria-hidden="true">
+        <defs><path id="circ" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs>
+        <circle cx="60" cy="60" r="58" fill="#550F19"/><use href="#sparkle" x="40" y="40" width="40" height="40" fill="none" stroke="#95CFE3" stroke-width="3"/>
+        <text><textPath href="#circ" fill="#E7D6BC" textLength="268" lengthAdjust="spacing">FRESH • TANGY • SPICY • CHAAT •</textPath></text>
+      </svg>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div id="marq"></div></div>
+
+  <section id="menu" class="menu">
+    <svg class="doodle d4 float"><use href="#lime"/></svg>
+    <svg class="doodle d5 spin"><use href="#ring"/></svg>
+    <h2 data-t="menu_title"></h2>
+    <p class="note" data-t="menu_note"></p>
+    <div id="deliv" class="deliv"></div>
+    <div id="cards" class="cards"></div>
+  </section>
+
+  <section id="how" class="how band-blue">
+    <h2 data-t="steps_title"></h2>
+    <ol id="steps"></ol>
+    <svg class="doodle d6 float"><use href="#swirl"/></svg>
+  </section>
+
+  <section id="info" class="info">
+    <h2 data-t="info.title"></h2>
+    <div id="infoCards" class="info-cards"></div>
+  </section>
+
+  <section id="events" class="events">
+    <h2 data-t="events.title"></h2>
+    <p class="ev-text" data-t="events.text"></p>
+    <div id="evPics" class="ev-pics"></div>
+    <a id="evBtn" class="btn ev-btn" href="#" target="_blank" rel="noopener"><span data-t="events.button"></span></a>
+  </section>
+
+  <section id="reviews" class="reviews">
+    <svg class="doodle d7 float"><use href="#leaf"/></svg>
+    <h2 data-t="reviews_title"></h2>
+    <div id="revs" class="revs"></div>
+  </section>
+
+  <section id="channel" class="channel band-maroon">
+    <svg class="doodle d8 spin"><use href="#sparkle"/></svg>
+    <h2 data-t="channel.title"></h2>
+    <p data-t="channel.text"></p>
+    <a id="chBtn" class="btn btn-blue" href="#" target="_blank" rel="noopener"><span data-t="channel.button"></span></a>
+  </section>
+</main>
+
+<footer class="foot band-green">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <span class="foot-word">ZAIQA</span>
+      <p data-t="footer"></p>
+    </div>
+    <div>
+      <h4>Hours</h4>
+      <p id="fHours"></p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a id="fWa" href="#" target="_blank" rel="noopener"></a>
+      <a id="ig" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a id="chLink" href="#" target="_blank" rel="noopener">WhatsApp Channel</a>
+    </div>
+    <div>
+      <h4>Find us</h4>
+      <p id="fFind"></p>
+    </div>
+  </div>
+</footer>
+
+<div id="bar" class="bar" hidden>
+  <div><strong id="barCount"></strong><span id="barTotal"></span></div>
+  <button id="barBtn" class="btn btn-blue" type="button">Order now</button>
+</div>
+<dialog id="dlg">
+  <form id="form" autocomplete="on">
+    <button type="button" class="x" id="dx" aria-label="Close">×</button>
+    <h3>Your order</h3>
+    <ul id="sum" class="sum"></ul>
+    <p class="late" id="late" hidden></p>
+    <div class="mode" id="mode">
+      <label><input type="radio" name="mode" value="delivery" checked> Delivery</label>
+      <label><input type="radio" name="mode" value="pickup"> Pickup</label>
+      <label id="rushLbl"><input type="radio" name="mode" value="rush"> Rush pickup</label>
+    </div>
+    <p class="dnote" id="modeNote"></p>
+    <label>Name<input name="name" required autocomplete="name"></label>
+    <label>Phone number<input name="phone" type="tel" required minlength="10" autocomplete="tel" placeholder="03xx xxxxxxx"></label>
+    <label id="addrWrap">Address<textarea id="addr" name="address" rows="2" required placeholder="House no, street, block (Park View City, Lahore)"></textarea></label>
+    <label>Notes <small>(optional)</small><textarea name="notes" rows="2" placeholder="Less spicy, extra imli, call on arrival..."></textarea></label>
+    <p class="dnote" id="dnote"></p>
+    <button class="btn" type="submit">Order now on WhatsApp</button>
+  </form>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
