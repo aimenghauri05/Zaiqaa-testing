@@ -5,12 +5,12 @@
   "hero": {
     "tagline": "Tangy. Spicy. Made fresh.",
     "title": "Zaiqa",
-    "subtitle": "Chaat the way it should taste. Pick your bowl, and place your order in seconds.",
+    "subtitle": "Chaat the way it should taste. Pick your items, and place your order in seconds.",
     "button": "Order now",
     "image": "images/hero.jpg"
   },
   "footer_info": {
-    "hours": ["Order taking: 12 PM to 3 PM", "Delivery: 4 PM to 6 PM"]
+    "hours": ["Orders till 2 PM", "Delivery: 4 PM to 6 PM"]
   },
   "marquee": [
     "Chaat",
@@ -22,24 +22,24 @@
     "Zaiqa"
   ],
   "menu_title": "Our Menu",
-  "menu_note": "Tap + on your bowls, then tap order and confirm your order via Whatsapp!",
+  "menu_note": "Tap + on your items, then tap order and confirm your order via Whatsapp!",
   "menu": [
     {
-      "name": "Single Katori",
+      "name": "Solo Chaska",
       "price": 180,
       "desc": "A crisp, single-serving bowl of black chickpeas, tender potatoes, and fresh garden veggies tossed in tangy spices.",
       "image": "images/single_katori.jpg",
       "serves": "1"
     },
     {
-      "name": "Social Bowl",
+      "name": "Chaar Yaar",
       "price": 650,
       "desc": "A shareable vibrant blend of spiced black chickpeas and potatoes, topped with fresh veggies, perfect for a casual group of friends.",
       "image": "images/social_bowl.jpg",
       "serves": "3-4"
     },
     {
-      "name": "Family Bowl",
+      "name": "Poora Khandaan",
       "price": 900,
       "desc": "Our signature gourmet black chickpea chaat scaled into a magnificent, high-end catering bowl built for a family gathering.",
       "image": "images/family_bowl.jpg",
@@ -48,7 +48,7 @@
   ],
   "steps_title": "How to order",
   "steps": [
-    "Pick your bowls from the menu",
+    "Pick your items from the menu",
     "Fill in your details and tap Order now",
     "We confirm on WhatsApp and deliver"
   ],
@@ -61,11 +61,11 @@
       },
       {
         "heading": "Same-day pickup",
-        "text": "Pickup for same day order is available for anyone (outside Park View too) who orders till 3pm."
+        "text": "Pickup for same day order is available for anyone (outside Park View too) who orders till 2pm."
       },
       {
         "heading": "Rush orders",
-        "text": "We are taking rush orders for Social and Family bowls (you can add a Single Katori to the same order). Rush charges: 150/-. We will not be delivering rush orders. They must be picked up."
+        "text": "We are taking rush orders for Chaar Yaar and Poora Khandaan (you can add a Solo Chaska to the same order). Rush charges: 150/-. We will not be delivering rush orders. They must be picked up."
       },
       {
         "heading": "Advance payment",
@@ -101,14 +101,14 @@
     "payment_note": "All orders will be processed after confirming Advance Payment only. Pay using the method below and send the screenshot on WhatsApp.",
     "area": "Park View City, Lahore",
     "note": "We deliver only within Park View City, Lahore.",
-    "cutoff": "3 PM",
-    "cutoff_hour": 15,
+    "cutoff": "2 PM",
+    "cutoff_hour": 14,
     "window": "4 PM to 6 PM",
-    "late_note": "Orders for today are closed (we take orders till 3 PM). You can still send yours and we will confirm the delivery time on WhatsApp.",
+    "late_note": "Orders for today are closed (we take orders till 2 PM). You can still send yours and we will confirm the delivery time on WhatsApp.",
     "closed_banner": "Orders for today are closed. You can still order now and we will deliver on the next available day.",
     "fee": 20,
     "free_from": 500,
     "rush_fee": 150,
-    "rush_items": ["Social Bowl", "Family Bowl"]
+    "rush_items": ["Chaar Yaar", "Poora Khandaan"]
   }
 }
