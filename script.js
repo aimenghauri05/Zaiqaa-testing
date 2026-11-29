@@ -43,7 +43,7 @@
   const lines=()=>C.menu.map((m,i)=>qty[i]?`• ${qty[i]} x ${m.name} (${money(m.price*qty[i])})`:'').filter(Boolean);
   const radio=v=>document.querySelector(`input[name=mode][value=${v}]`);
   const mode=()=>document.querySelector('input[name=mode]:checked').value;
-  const rushOK=()=>C.menu.every((m,i)=>!qty[i]||(D.rush_items||[]).includes(m.name));
+  const rushOK=()=>C.menu.some((m,i)=>qty[i]&&(D.rush_items||[]).includes(m.name));
   const fee=()=>{const m=mode();if(m==='pickup')return 0;if(m==='rush')return D.rush_fee||0;return total()>=(D.free_from||0)?0:(D.fee||0)};
   const feeText=()=>{const m=mode(),f=fee();
     if(m==='rush')return 'Rush charges: '+money(f);
@@ -69,7 +69,7 @@
     if(m==='delivery'){const f=fee();note=(f?`Delivery charges ${money(f)} apply on orders below ${money(D.free_from)}. Add ${money(D.free_from-total())} more for free delivery.`:`Free delivery on orders of ${money(D.free_from)} or more.`)+` Delivery time: ${D.window}.`}
     else if(m==='pickup')note='Same-day pickup is available for orders placed till '+D.cutoff+'. We will share the pickup details on WhatsApp.';
     else note='Rush orders are pickup only (no delivery). Rush charges: '+money(D.rush_fee)+'.';
-    if(!ok)note+=' Rush is only available for '+(D.rush_items||[]).join(' and ')+'.';
+    if(!ok)note+=' Rush needs at least one '+(D.rush_items||[]).join(' or ')+' in your order.';
     $('modeNote').textContent=note;
     $('sum').innerHTML=lines().map(l=>`<li>${esc(l.slice(2))}</li>`).join('')+`<li>${esc(feeText())}</li><li class="tot">Total: ${money(total()+fee())}</li>`;
     update();
