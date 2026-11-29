@@ -75,7 +75,9 @@
     ]
   },
   "payment_methods": [
-    "Easypaisa: 0341 7217769 (Aimen)",
+    "Easypaisa: 03XX XXXXXXX (Account title)",
+    "JazzCash: 03XX XXXXXXX (Account title)",
+    "Bank transfer: Bank name, IBAN PK00 XXXX 0000 0000 0000 0000 (Account title)"
   ],
   "events": {
     "title": "Looking for snacks for your event in Lahore?",
