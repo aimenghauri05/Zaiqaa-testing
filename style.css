@@ -164,3 +164,32 @@ dialog .mode label:has(input:checked){background:var(--maroon);color:var(--cream
 dialog .mode label.off{opacity:.45;cursor:not-allowed}
 dialog .mode input{width:auto;accent-color:var(--blue);padding:0}
 dialog [hidden]{display:none}
+/* Tighter gap after "How to order" */
+.how{padding-bottom:3rem}
+
+/* Delivery section: green dotted band behind the heading only */
+.info-cards{padding:0 1.25rem}
+@media(min-width:1000px){
+  .info-cards{grid-template-columns:repeat(4,1fr);max-width:1250px}
+}
+.info h2{
+  background-color:var(--green);
+  background-image:radial-gradient(rgba(149,207,227,.22) 2px,transparent 2.5px);
+  background-size:26px 26px;
+  color:var(--cream);
+  padding:2.5rem 1.25rem;
+}
+.info-cards{padding:0 1.25rem}
+.pay{background:var(--blue);padding:.6rem .9rem;border-radius:14px;font-size:.98rem;font-weight:700}
+
+/* ---- NEW: "orders closed for today" banner ---- */
+.closed{background:var(--maroon);color:var(--cream);text-align:center;padding:.6rem 1rem;font-size:1rem;line-height:1.35}
+.closed[hidden]{display:none}
+.closed a{color:var(--blue);margin-left:.4rem;white-space:nowrap}
+
+/* ---- NEW: payment methods (info card + order form) ---- */
+.pay-list{list-style:none;padding:0;margin-top:.5rem;display:grid;gap:.3rem}
+.pay-list:empty{display:none}
+.pay-list li{padding:.35rem .7rem;background:var(--cream);border:2px solid var(--green);border-radius:12px;font-size:.98rem}
+.info-card .pay-list{margin-top:.8rem}
+.pay[hidden]{display:none}

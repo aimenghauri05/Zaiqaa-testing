@@ -53,7 +53,7 @@
     "We confirm on WhatsApp and deliver"
   ],
   "info": {
-    "title": "Delivery, pickup & rush orders",
+    "title": "Delivery, Pickup , Rush orders & Payment",
     "cards": [
       {
         "heading": "Delivery",
@@ -66,15 +66,25 @@
       {
         "heading": "Rush orders",
         "text": "We are taking rush orders for only Social and Family bowls. Rush charges: 150/-. We will not be delivering rush orders. They must be picked up."
+      },
+      {
+        "heading": "Advance payment",
+        "text": "All orders will be processed after confirming Advance Payment only. Pay by any of these, then send the screenshot on WhatsApp:",
+        "show_methods": true
       }
     ]
   },
+  "payment_methods": [
+    "Easypaisa: 03XX XXXXXXX (Account title)",
+    "JazzCash: 03XX XXXXXXX (Account title)",
+    "Bank transfer: Bank name, IBAN PK00 XXXX 0000 0000 0000 0000 (Account title)"
+  ],
   "events": {
     "title": "Looking for snacks for your event in Lahore?",
-    "text": "Whether you’re hosting a wedding, corporate mixer, or birthday party, our chaat delivers authentic street-style flavors. Share your guest count, date and location and let us handle the rest.",
-    "button": "Order for your event",
-    "message": "Hey! I would like to book chaat for an event.\n\nDate:\nNumber of guests:\nLocation:",
-    "images": ["images/event1.jpg", "images/event2.jpg", "images/event3.jpg"]
+    "text": "Whether you’re hosting an intimate wedding, corporate mixer, or birthday party, our chaat delivers authentic street-style flavors. Share your guest count, date and location and let us handle the rest.",
+    "button": "Get in touch",
+    "message": "Hey! I would like to discuss ordering for an event.\n\nDate:\nNumber of guests:\nLocation:\nEvent time",
+    "images": ["images/event2.jpg", "images/event3.jpg"]
   },
   "reviews_title": "What people are saying about us",
   "reviews_empty": "Tried ZAIQA? Send us your review on WhatsApp and see it right here.",
@@ -90,12 +100,14 @@
     "instagram": "https://www.instagram.com/zaaiqaa_/"
   },
   "delivery": {
+    "payment_note": "All orders will be processed after confirming Advance Payment only. Pay using one of the methods below and send the screenshot on WhatsApp.",
     "area": "Park View City, Lahore",
     "note": "We deliver only within Park View City, Lahore.",
     "cutoff": "3 PM",
     "cutoff_hour": 15,
     "window": "4 PM to 6 PM",
     "late_note": "Orders for today are closed (we take orders till 3 PM). You can still send yours and we will confirm the delivery time on WhatsApp.",
+    "closed_banner": "Orders for today are closed. You can still order now and we will deliver on the next available day.",
     "fee": 20,
     "free_from": 500,
     "rush_fee": 150,

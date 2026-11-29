@@ -6,6 +6,24 @@
   document.querySelectorAll('[data-t]').forEach(el=>el.textContent=get(C,el.dataset.t)||'');
   const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const D=C.delivery||{}, money=n=>'Rs. '+n.toLocaleString('en-PK')+'/-';
+
+  /* ---- closed-for-today check (Pakistan time) ---- */
+  const isLate=()=>{
+    const h=+new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Karachi',hour:'2-digit',hour12:false}).format(new Date());
+    return h>=(D.cutoff_hour||24);
+  };
+  const refreshClosed=()=>{
+    const late=isLate();
+    $('closedBar').hidden=!late||!D.closed_banner;
+    $('closedTxt').textContent=D.closed_banner||'';
+  };
+  refreshClosed();
+  setInterval(refreshClosed,60000);
+
+  /* ---- payment methods (shown in the info card and the order form) ---- */
+  const methods=C.payment_methods||[];
+  const methodsHTML=()=>methods.length?`<ul class="pay-list">${methods.map(m=>`<li>${esc(m)}</li>`).join('')}</ul>`:'';
+
   $('heroImg').src=C.hero.image;
   [...C.hero.title].forEach((ch,i)=>{const s=document.createElement('span');s.textContent=ch;s.style.animationDelay=(.15+i*.12)+'s';$('title').append(s)});
   $('marq').innerHTML=[...Array(2)].map(()=>C.marquee.map(w=>`<span>${esc(w)}</span><i>✦</i>`).join('')).join('');
@@ -13,7 +31,7 @@
   const qty=C.menu.map(()=>0);
   $('cards').innerHTML=C.menu.map((m,i)=>`<article class="card"><div class="ph"><img src="${esc(m.image)}" alt="${esc(m.name)}" loading="lazy"></div><div class="in"><h3>${esc(m.name)}</h3><p class="serves">Serves ${esc(m.serves)}</p><p>${esc(m.desc)}</p><div class="row"><span class="price">${money(m.price)}</span><div class="step"><button data-i="${i}" data-d="-1" aria-label="Remove one ${esc(m.name)}">−</button><b id="q${i}">0</b><button data-i="${i}" data-d="1" aria-label="Add one ${esc(m.name)}">+</button></div></div></div></article>`).join('');
   $('steps').innerHTML=C.steps.map(s=>`<li>${esc(s)}</li>`).join('');
-  $('infoCards').innerHTML=((C.info&&C.info.cards)||[]).map(c=>`<div class="info-card"><h3>${esc(c.heading)}</h3><p>${esc(c.text)}</p></div>`).join('');
+  $('infoCards').innerHTML=((C.info&&C.info.cards)||[]).map(c=>`<div class="info-card"><h3>${esc(c.heading)}</h3><p>${esc(c.text)}</p>${c.show_methods?methodsHTML():''}</div>`).join('');
   $('evPics').innerHTML=(C.events.images||[]).map(s=>`<div class="evp"><img src="${esc(s)}" alt="ZAIQA snacks for events" loading="lazy"></div>`).join('');
   $('evBtn').href=`https://wa.me/${C.whatsapp}?text=${encodeURIComponent(C.events.message||'')}`;
   $('revs').innerHTML=C.reviews.length?C.reviews.map(r=>`<blockquote class="rev"><div class="stars">${'★'.repeat(r.stars||5)}</div><p>${esc(r.text)}</p><cite>${esc(r.name)}</cite></blockquote>`).join(''):`<div class="rev empty"><p>${esc(C.reviews_empty)}</p></div>`;
@@ -69,8 +87,10 @@
     radio('delivery').checked=true;
     renderForm();
     $('dnote').textContent=D.note||'';
-    const h=+new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Karachi',hour:'2-digit',hour12:false}).format(new Date());
-    const late=h>=(D.cutoff_hour||24);$('late').hidden=!late;$('late').textContent=D.late_note||'';
+    $('payNote').textContent=D.payment_note||'';
+    $('payList').innerHTML=methods.map(m=>`<li>${esc(m)}</li>`).join('');
+    $('payBox').hidden=!(D.payment_note||methods.length);
+    const late=isLate();$('late').hidden=!late;$('late').textContent=D.late_note||'';
     dlg.showModal();
   };
   $('dx').onclick=()=>dlg.close();
@@ -85,7 +105,7 @@
     dlg.close();
   });
   $('fHours').innerHTML=((C.footer_info&&C.footer_info.hours)||[]).map(esc).join('<br>');
-  $('fWa').href='https://wa.me/'+C.whatsapp;$('fWa').textContent='+'+C.whatsapp;
+  $('fWa').href='https://wa.me/'+C.whatsapp;$('fWa').textContent='Whatsapp Chat';
   $('fFind').textContent=D.area||'';
   update();
 })();

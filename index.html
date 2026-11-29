@@ -6,6 +6,22 @@
 <link rel="icon" href="images/favicon.png">
 <title>ZAIQA | Chaat, tangy and made fresh</title>
 <meta name="description" content="ZAIQA chaat. Order Single Katori, Social Bowl or Family Bowl on WhatsApp.">
+
+<!-- Social sharing preview (WhatsApp, Facebook, Instagram, X).
+     If your website address changes, update the three URLs below. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZAIQA">
+<meta property="og:title" content="ZAIQA | Chaat, tangy and made fresh">
+<meta property="og:description" content="Tangy, spicy chaat made fresh in Lahore. Pick your bowl and order on WhatsApp in seconds.">
+<meta property="og:url" content="https://zaiqaa.netlify.app/">
+<meta property="og:image" content="https://zaiqaa.netlify.app/images/hero.jpg">
+<meta property="og:image:alt" content="A bowl of ZAIQA chaat">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ZAIQA | Chaat, tangy and made fresh">
+<meta name="twitter:description" content="Tangy, spicy chaat made fresh in Lahore. Order on WhatsApp.">
+<meta name="twitter:image" content="https://zaiqaa.netlify.app/images/hero.jpg">
+<meta name="theme-color" content="#124D27">
+
 <link rel="preload" href="fonts/holly-berry-pop.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -20,6 +36,10 @@
     <symbol id="lime" viewBox="0 0 64 64"><path d="M6 42a26 26 0 0 1 52 0Z M32 42V18 M32 42L14 26 M32 42l18-16"/></symbol>
   </defs>
 </svg>
+
+<div id="closedBar" class="closed" role="status" hidden>
+  <span id="closedTxt"></span> <a href="#menu">See menu</a>
+</div>
 
 <header class="top">
 <a class="logo" href="#home" aria-label="ZAIQA"><img class="logo-img" src="images/logo.png" alt="ZAIQA"></a>
@@ -137,6 +157,10 @@
     <label id="addrWrap">Address<textarea id="addr" name="address" rows="2" required placeholder="House no, street, block (Park View City, Lahore)"></textarea></label>
     <label>Notes <small>(optional)</small><textarea name="notes" rows="2" placeholder="Less spicy, extra imli, call on arrival..."></textarea></label>
     <p class="dnote" id="dnote"></p>
+    <div class="pay" id="payBox">
+      <p id="payNote"></p>
+      <ul class="pay-list" id="payList"></ul>
+    </div>
     <button class="btn" type="submit">Order now on WhatsApp</button>
   </form>
 </dialog>
