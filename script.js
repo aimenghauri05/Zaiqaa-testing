@@ -53,7 +53,7 @@
   function update(){
     const n=count(),f=fee(),m=mode();
     $('bar').hidden=!n;
-    $('barCount').textContent=n+(n===1?' bowl':' bowls');
+    $('barCount').textContent=n+(n===1?' item':' items');
     const tag=m==='pickup'?' · pickup':m==='rush'?` · incl. ${money(f)} rush`:(f?` · incl. ${money(f)} delivery`:' · free delivery');
     $('barTotal').textContent=money(total()+f)+tag;
   }
