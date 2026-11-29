@@ -1,0 +1,166 @@
+@font-face{font-family:"Holly Berry Pop";src:url(fonts/holly-berry-pop.ttf);font-display:swap}
+@font-face{font-family:"ChunkFive";src:url(fonts/chunk-five.ttf);font-display:swap}
+@font-face{font-family:"CDA Independence";src:url(fonts/cda-independence.ttf);font-display:swap}
+:root{--cream:#E7D6BC;--green:#124D27;--blue:#95CFE3;--maroon:#550F19;--paper:#f4e9d6}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:"CDA Independence",Georgia,serif;font-size:1.2rem;line-height:1.5;color:var(--green);overflow-x:hidden;
+background-color:var(--cream);
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .2 0 0 0 0 .1 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,.logo{font-weight:400}
+h2{font-family:"ChunkFive",Georgia,serif;font-size:clamp(2rem,5vw,3.2rem);color:var(--maroon);text-align:center;line-height:1.1}
+section{position:relative;padding:5rem 1.25rem;overflow:hidden}
+.doodle{position:absolute;width:72px;height:72px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;opacity:.55}
+.float{animation:float 6s ease-in-out infinite}.spin{animation:spin 18s linear infinite}
+@keyframes float{50%{transform:translateY(-14px) rotate(8deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.d1{top:12%;left:3%;color:var(--maroon)}.d2{top:8%;right:6%;color:var(--green);width:56px}.d3{bottom:6%;left:44%;color:var(--green);width:90px}
+.d4{top:5%;right:5%;color:var(--maroon);width:90px}.d5{bottom:4%;left:4%;color:var(--green);width:100px}
+.d6{bottom:8%;right:6%;color:var(--green)}.d7{top:8%;left:5%;color:var(--green);width:80px}.d8{top:10%;left:8%;color:var(--blue);width:60px}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:1.5rem;padding:.7rem 1.25rem;background:rgba(231,214,188,.92);backdrop-filter:blur(8px);border-bottom:3px solid var(--green)}
+.logo{font-family:"Holly Berry Pop",cursive;font-size:2rem;color:var(--maroon);text-decoration:none;margin-right:auto;letter-spacing:.04em}
+.top nav{display:flex;gap:1.4rem}.top nav a{color:var(--green);text-decoration:none;font-size:1.05rem}.top nav a:hover{color:var(--maroon);text-decoration:underline wavy}
+.btn{display:inline-block;font-family:"ChunkFive",serif;font-size:1.1rem;background:var(--maroon);color:var(--cream);padding:.85rem 1.6rem;border-radius:99px;border:3px solid var(--green);box-shadow:4px 4px 0 var(--green);text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px) rotate(-1.5deg);box-shadow:6px 6px 0 var(--green)}.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--green)}
+.btn-sm{font-size:.95rem;padding:.5rem 1.1rem}.btn-blue{background:var(--blue);color:var(--green)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center;max-width:1150px;margin:0 auto;overflow:visible}
+.tag{font-size:1.4rem;color:var(--maroon)}
+#title{font-family:"Holly Berry Pop",cursive;font-size:clamp(4.5rem,14vw,9rem);line-height:.95;color:var(--maroon);text-shadow:5px 5px 0 var(--blue);margin:.2rem 0 1rem}
+#title span{display:inline-block;animation:pop .7s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{opacity:0;transform:translateY(60px) rotate(-14deg) scale(.6)}}
+.sub{max-width:30rem;margin-bottom:1.6rem}
+.hero-pic{position:relative;justify-self:center;width:min(100%,430px)}
+.arch{border:6px solid var(--green);border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:4/5;box-shadow:14px 14px 0 var(--blue);background:var(--paper)}
+.arch img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;width:128px;right:-22px;bottom:30px;animation:spin 20s linear infinite}
+.badge text{font-family:"ChunkFive",serif;font-size:10.5px;letter-spacing:.5px}
+.marquee{background:var(--green);color:var(--cream);overflow:hidden;white-space:nowrap;padding:.9rem 0;border-block:4px solid var(--maroon);font-family:"ChunkFive",serif;font-size:1.5rem}
+#marq{display:inline-block;animation:slide 28s linear infinite}#marq span{margin:0 1.4rem}#marq i{color:var(--blue);font-style:normal}
+@keyframes slide{to{transform:translateX(-50%)}}
+.menu{background:var(--green);background-image:radial-gradient(rgba(149,207,227,.22) 2px,transparent 2.5px);background-size:26px 26px;color:var(--cream)}
+.menu h2{color:var(--cream)}.note{text-align:center;margin:.6rem 0 2.6rem;color:var(--blue)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem;max-width:1100px;margin:0 auto}
+.card{background:var(--cream);color:var(--green);border:4px solid var(--cream);border-radius:26px;overflow:hidden;box-shadow:8px 8px 0 var(--maroon);transition:transform .25s}
+.card:hover{transform:rotate(-1.2deg) translateY(-6px)}.card:hover img{transform:scale(1.07)}
+.card .ph{aspect-ratio:4/3;overflow:hidden}.card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.card .in{padding:1.1rem 1.3rem 1.4rem}.card h3{font-family:"ChunkFive",serif;font-weight:400;font-size:1.6rem;color:var(--maroon)}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem}
+.price{font-family:"Holly Berry Pop",cursive;font-size:2.1rem;color:var(--green)}
+.step{display:flex;align-items:center;border:3px solid var(--green);border-radius:99px;background:var(--paper)}
+.step button{width:2.5rem;height:2.5rem;border:0;background:none;font:1.6rem "ChunkFive";color:var(--maroon);cursor:pointer}
+.step button:hover{color:var(--green)}.step b{min-width:1.6rem;text-align:center;font-family:"ChunkFive"}
+.step b.bump{animation:bump .3s}@keyframes bump{50%{transform:scale(1.6)}}
+.band-blue{background:var(--blue);background-image:radial-gradient(rgba(18,77,39,.13) 2px,transparent 2.5px);background-size:22px 22px}
+.how ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem;max-width:960px;margin:2.5rem auto 0;counter-reset:s}
+.how li{counter-increment:s;text-align:center;font-size:1.3rem}
+.how li::before{content:counter(s);display:grid;place-items:center;width:4.2rem;height:4.2rem;margin:0 auto .8rem;border-radius:50%;background:var(--maroon);color:var(--cream);font:2rem "Holly Berry Pop";border:3px solid var(--green);box-shadow:4px 4px 0 var(--green)}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.6rem;max-width:1050px;margin:2.5rem auto 0}
+.rev{background:var(--paper);border:3px solid var(--green);border-radius:22px;padding:1.5rem;box-shadow:6px 6px 0 var(--blue)}
+.rev:nth-child(even){transform:rotate(1deg)}.rev:nth-child(odd){transform:rotate(-1deg)}
+.rev p{font-size:1.25rem}.rev cite{display:block;margin-top:.8rem;font:1.05rem "ChunkFive";color:var(--maroon)}.stars{color:var(--maroon);letter-spacing:.2em}
+.rev.empty{grid-column:1/-1;text-align:center;transform:none;border-style:dashed}
+.channel{background-color:var(--maroon);color:var(--cream);text-align:center}.channel h2{color:var(--cream)}.channel p{margin:.8rem 0 1.8rem}
+.channel .btn{border-color:var(--cream);box-shadow:4px 4px 0 var(--cream)}.channel .btn[aria-disabled=true]{opacity:.6;pointer-events:none}
+.band-maroon::before,.band-green::before{content:"";position:absolute;inset:0 0 auto 0;height:22px;background:radial-gradient(circle at 22px 0,var(--cream) 20px,transparent 21px) 0 0/44px 22px repeat-x}
+.band-green{position:relative}.foot{background:var(--green);color:var(--cream);text-align:center;padding:3.5rem 1rem 2.5rem}.foot .logo{color:var(--blue);margin:0}
+.bar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:30;width:min(94%,560px);display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--cream);border:3px solid var(--green);border-radius:99px;padding:.5rem .6rem .5rem 1.4rem;box-shadow:6px 6px 0 var(--maroon);animation:up .4s cubic-bezier(.3,1.5,.5,1)}
+.bar[hidden]{display:none}.bar strong{font-family:"ChunkFive";color:var(--maroon);margin-right:.6rem}.bar .btn{padding:.6rem 1.1rem;font-size:.95rem}
+@keyframes up{from{transform:translate(-50%,120%)}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center}.sub{margin-inline:auto}.top nav{display:none}.badge{right:-8px}.hero-text .btn{margin-inline:auto}}
+.logo{display:flex;align-items:center;gap:.5rem}.logo-img{height:2.6rem;width:auto}
+.deliv{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1rem;max-width:760px;margin:0 auto 2.4rem;padding:.7rem 1.4rem;background:var(--blue);color:var(--green);border:3px solid var(--cream);border-radius:99px;font-family:"ChunkFive",serif;font-size:1rem;text-align:center}.deliv i{font-style:normal;color:var(--maroon)}
+.serves{font-size:1rem;color:var(--maroon);margin:.1rem 0 .3rem}
+.foot-logo{height:5rem;background:var(--cream);border-radius:50%;padding:.6rem;margin-bottom:.6rem}
+.links{margin-top:1rem;display:flex;gap:1.6rem;justify-content:center}.links a{color:var(--blue);text-decoration:underline wavy}
+.bar button.btn{font-family:"ChunkFive",serif}
+dialog{border:4px solid var(--green);border-radius:26px;background:var(--cream);color:var(--green);width:min(94%,460px);max-height:92vh;padding:0;box-shadow:10px 10px 0 var(--maroon);font-family:"CDA Independence",serif;font-size:1.1rem;margin:auto}
+dialog::backdrop{background:rgba(18,77,39,.55)}dialog[open]{animation:pop2 .35s cubic-bezier(.3,1.5,.5,1)}@keyframes pop2{from{transform:scale(.85);opacity:0}}
+dialog form{padding:1.6rem;display:grid;gap:.9rem;position:relative}dialog h3{font:1.8rem "ChunkFive";color:var(--maroon);font-weight:400}
+.x{position:absolute;right:.8rem;top:.5rem;border:0;background:none;font-size:2rem;color:var(--maroon);cursor:pointer}
+.sum{list-style:none;padding:.7rem 1rem;background:var(--paper);border:2px dashed var(--green);border-radius:14px}.sum .tot{font-family:"ChunkFive";color:var(--maroon);margin-top:.3rem}
+dialog label{display:grid;gap:.2rem;font-family:"ChunkFive";font-size:.95rem}dialog small{font-family:"CDA Independence"}
+dialog input,dialog textarea{font:1.1rem "CDA Independence",serif;padding:.6rem .8rem;border:3px solid var(--green);border-radius:14px;background:var(--paper);color:var(--green);width:100%}
+dialog input:focus,dialog textarea:focus{outline:3px solid var(--blue)}.dnote{font-size:.95rem;color:var(--maroon)}.late{background:var(--blue);padding:.6rem .9rem;border-radius:14px;font-size:.98rem}
+.logo-img{height:3rem}
+@media(max-width:800px){.bar{bottom:72px}}
+.doodle{display:none}
+.band-maroon::before,.band-green::before{display:none}
+.price{font-family:"CDA Independence",Georgia,serif;font-weight:700}
+.events{background:var(--paper);border-block:4px solid var(--green);text-align:center}
+.ev-text{max-width:42rem;margin:1rem auto 2rem}
+.ev-pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.6rem;max-width:1000px;margin:0 auto}
+.evp{aspect-ratio:4/3;overflow:hidden;border:4px solid var(--green);border-radius:22px;box-shadow:6px 6px 0 var(--maroon);background:var(--cream)}
+.evp img{width:100%;height:100%;object-fit:cover;display:block}
+.ev-btn{margin-top:2.2rem}
+/* ---------- Section colours + dotted dividers ---------- */
+
+/* CREAM sections: hero, how to order, reviews, footer */
+.hero{background:none}
+.how,.how.band-blue{background:none}
+.reviews{background:none}
+.foot{background:none;color:var(--green)}
+
+/* GREEN sections: menu, event booking, WhatsApp channel */
+.menu{background-color:var(--green)}
+.events{background:var(--green);color:var(--cream);border-block:0}
+.events h2{color:var(--cream)}
+.channel{background:var(--green);color:var(--cream)}
+
+/* Event section tweaks so it reads well on green */
+.evp{border-color:var(--cream);box-shadow:6px 6px 0 var(--maroon)}
+.ev-btn{border-color:var(--cream);box-shadow:4px 4px 0 var(--cream)}
+.ev-btn:hover{box-shadow:6px 6px 0 var(--cream)}
+
+/* Footer text colours for the cream background */
+.foot .logo{color:var(--maroon)}
+.links a{color:var(--maroon)}
+
+/* Dotted dividers (cream dots on green sections, green dots on cream ones) */
+.menu,.events,.channel{border-top:6px dotted var(--cream)}
+.how,.reviews,.foot{border-top:6px dotted var(--green)}
+#title{color:var(--green);text-shadow:none}
+/* Same dotted pattern on all green sections */
+.menu,.events,.channel{
+  background-color:var(--green);
+  background-image:radial-gradient(rgba(149,207,227,.22) 2px,transparent 2.5px);
+  background-size:26px 26px;
+}
+/* Remove dotted dividers */
+.menu,.events,.channel,.how,.reviews,.foot{border-top:0}
+@media(max-width:800px){
+  .deliv i{display:none}
+}
+@media(max-width:800px){
+  .deliv i{display:none}
+  .deliv span:nth-of-type(1){flex-basis:100%}
+  .deliv span:nth-of-type(3){border-left:3px solid var(--maroon);padding-left:1rem}
+}
+.foot{padding:4rem 1.25rem 3rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2.5rem;max-width:1100px;margin:0 auto;text-align:left}
+.foot h4{font:1rem "ChunkFive",serif;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:.7rem}
+.foot-grid p{margin-bottom:.3rem}
+.foot-grid a{display:block;color:var(--cream);text-decoration:none;margin-bottom:.35rem}
+.foot-grid a:hover{color:var(--blue);text-decoration:underline wavy}
+.foot-brand .foot-logo{display:block;margin-bottom:.8rem}
+@media(max-width:800px){
+  .foot-grid{grid-template-columns:1fr;text-align:center;gap:1.8rem}
+  .foot-brand .foot-logo{margin-inline:auto}
+}
+.foot-word{display:block;font-family:"Holly Berry Pop",cursive;font-size:3.4rem;line-height:1;color:var(--maroon);margin-bottom:.6rem}
+.foot h4{color:var(--green)}
+.foot,.foot-grid p,.foot-grid a{color:var(--maroon)}
+.foot-grid a:hover{color:var(--green)}
+
+/* ---- Delivery / pickup / rush info section ---- */
+.info{text-align:center}
+.info-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.6rem;max-width:1050px;margin:2.5rem auto 0}
+.info-card{background:var(--paper);border:3px solid var(--green);border-radius:22px;padding:1.5rem;box-shadow:6px 6px 0 var(--blue);text-align:left}
+.info-card h3{font:1.5rem "ChunkFive",serif;font-weight:400;color:var(--maroon);margin-bottom:.5rem}
+
+/* ---- Order type options in the form ---- */
+dialog .mode{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+dialog .mode label{display:flex;align-items:center;justify-content:center;gap:.35rem;padding:.5rem .3rem;border:3px solid var(--green);border-radius:99px;background:var(--paper);font-size:.85rem;cursor:pointer;text-align:center}
+dialog .mode label:has(input:checked){background:var(--maroon);color:var(--cream)}
+dialog .mode label.off{opacity:.45;cursor:not-allowed}
+dialog .mode input{width:auto;accent-color:var(--blue);padding:0}
+dialog [hidden]{display:none}
