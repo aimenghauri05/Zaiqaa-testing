@@ -82,7 +82,7 @@
     "text": "Whether you’re hosting an intimate wedding, corporate mixer, or birthday party, our chaat delivers authentic street-style flavors. Share your guest count, date and location and let us handle the rest.",
     "button": "Get in touch",
     "message": "Hey! I would like to discuss ordering for an event.\n\nDate:\nNumber of guests:\nLocation:\nEvent time",
-    "images": ["images/event2.jpg", "images/event3.jpg"]
+    "images": ["images/event1.jpg","images/event2.jpg", "images/event3.jpg"]
   },
   "reviews_title": "What people are saying about us",
   "reviews_empty": "Tried ZAIQA? Send us your review on WhatsApp and see it right here.",
