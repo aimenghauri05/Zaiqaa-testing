@@ -66,7 +66,7 @@
     $('addrWrap').hidden=m!=='delivery';
     $('addr').required=m==='delivery';
     let note='';
-    if(m==='delivery'){const f=fee();note=f?`Delivery charges ${money(f)} apply on orders below ${money(D.free_from)}. Add ${money(D.free_from-total())} more for free delivery.`:`Free delivery on orders of ${money(D.free_from)} or more.`}
+    if(m==='delivery'){const f=fee();note=(f?`Delivery charges ${money(f)} apply on orders below ${money(D.free_from)}. Add ${money(D.free_from-total())} more for free delivery.`:`Free delivery on orders of ${money(D.free_from)} or more.`)+` Delivery time: ${D.window}.`}
     else if(m==='pickup')note='Same-day pickup is available for orders placed till '+D.cutoff+'. We will share the pickup details on WhatsApp.';
     else note='Rush orders are pickup only (no delivery). Rush charges: '+money(D.rush_fee)+'.';
     if(!ok)note+=' Rush is only available for '+(D.rush_items||[]).join(' and ')+'.';
