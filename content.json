@@ -1,0 +1,104 @@
+{
+  "brand": "ZAIQA",
+  "whatsapp": "923417217769",
+  "order_greeting": "Hey! I would like to place an order:",
+  "hero": {
+    "tagline": "Tangy. Spicy. Made fresh.",
+    "title": "Zaiqa",
+    "subtitle": "Chaat the way it should taste. Pick your bowl, and place your order in seconds.",
+    "button": "Order now",
+    "image": "images/hero.jpg"
+  },
+  "footer_info": {
+    "hours": ["Order taking: 12 PM to 3 PM", "Delivery: 4 PM to 6 PM"]
+  },
+  "marquee": [
+    "Chaat",
+    "Tangy",
+    "Spicy",
+    "Imli",
+    "Juicy",
+    "Fresh",
+    "Zaiqa"
+  ],
+  "menu_title": "Our Menu",
+  "menu_note": "Tap + on your bowls, then tap order and confirm your order via Whatsapp!",
+  "menu": [
+    {
+      "name": "Single Katori",
+      "price": 180,
+      "desc": "A crisp, single-serving bowl of black chickpeas, tender potatoes, and fresh garden veggies tossed in tangy spices.",
+      "image": "images/single_katori.jpg",
+      "serves": "1"
+    },
+    {
+      "name": "Social Bowl",
+      "price": 650,
+      "desc": "A shareable vibrant blend of spiced black chickpeas and potatoes, topped with fresh veggies, perfect for a casual group of friends.",
+      "image": "images/social_bowl.jpg",
+      "serves": "3-4"
+    },
+    {
+      "name": "Family Bowl",
+      "price": 900,
+      "desc": "Our signature gourmet black chickpea chaat scaled into a magnificent, high-end catering bowl built for a family gathering.",
+      "image": "images/family_bowl.jpg",
+      "serves": "6"
+    }
+  ],
+  "steps_title": "How to order",
+  "steps": [
+    "Pick your bowls from the menu",
+    "Fill in your details and tap Order now",
+    "We confirm on WhatsApp and deliver"
+  ],
+  "info": {
+    "title": "Delivery, pickup & rush orders",
+    "cards": [
+      {
+        "heading": "Delivery",
+        "text": "We are delivering only in Park View City: 20/- on orders below 500/-. Free on orders of 500/- or more."
+      },
+      {
+        "heading": "Same-day pickup",
+        "text": "Pickup for same day order is available for anyone (outside Park View too) who orders till 3pm."
+      },
+      {
+        "heading": "Rush orders",
+        "text": "We are taking rush orders for only Social and Family bowls. Rush charges: 150/-. We will not be delivering rush orders. They must be picked up."
+      }
+    ]
+  },
+  "events": {
+    "title": "Looking for snacks for your event in Lahore?",
+    "text": "Whether you’re hosting a wedding, corporate mixer, or birthday party, our chaat delivers authentic street-style flavors. Share your guest count, date and location and let us handle the rest.",
+    "button": "Order for your event",
+    "message": "Hey! I would like to book chaat for an event.\n\nDate:\nNumber of guests:\nLocation:",
+    "images": ["images/event1.jpg", "images/event2.jpg", "images/event3.jpg"]
+  },
+  "reviews_title": "What people are saying about us",
+  "reviews_empty": "Tried ZAIQA? Send us your review on WhatsApp and see it right here.",
+  "reviews": [],
+  "channel": {
+    "title": "Join our WhatsApp Channel",
+    "text": "New batches, offers and updates, straight to your phone.",
+    "button": "Follow the channel",
+    "url": "https://whatsapp.com/channel/0029Vb9L39iJpe8kwmBiaY1l"
+  },
+  "footer": "Made with love",
+  "social": {
+    "instagram": "https://www.instagram.com/zaaiqaa_/"
+  },
+  "delivery": {
+    "area": "Park View City, Lahore",
+    "note": "We deliver only within Park View City, Lahore.",
+    "cutoff": "3 PM",
+    "cutoff_hour": 15,
+    "window": "4 PM to 6 PM",
+    "late_note": "Orders for today are closed (we take orders till 3 PM). You can still send yours and we will confirm the delivery time on WhatsApp.",
+    "fee": 20,
+    "free_from": 500,
+    "rush_fee": 150,
+    "rush_items": ["Social Bowl", "Family Bowl"]
+  }
+}
