@@ -1,7 +1,7 @@
 (async function(){
   let C;
   try{C=await (await fetch('content.json',{cache:'no-cache'})).json()}
-  catch(e){document.body.insertAdjacentHTML('afterbegin','<p style="padding:2rem">Could not load content.json. Open the site through Netlify or a local server.</p>');return}
+  catch(e){document.body.insertAdjacentHTML('afterbegin','<p style="padding:2rem">Could not load content.json. Open the site through its web address or a local server.</p>');return}  
   const get=(o,p)=>p.split('.').reduce((a,k)=>a&&a[k],o);
   document.querySelectorAll('[data-t]').forEach(el=>el.textContent=get(C,el.dataset.t)||'');
   const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -91,9 +91,12 @@
     $('payList').innerHTML=methods.map(m=>`<li>${esc(m)}</li>`).join('');
     $('payBox').hidden=!(D.payment_note||methods.length);
     const late=isLate();$('late').hidden=!late;$('late').textContent=D.late_note||'';
+    $('form').hidden=false;
+    $('thanks').hidden=true;
     dlg.showModal();
   };
   $('dx').onclick=()=>dlg.close();
+  $('tx').onclick=$('tdone').onclick=()=>dlg.close();
   dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
   dlg.addEventListener('close',()=>{radio('delivery').checked=true;update()});
   $('form').addEventListener('submit',e=>{
@@ -101,8 +104,33 @@
     const type=m==='delivery'?'Delivery':m==='rush'?'Rush pickup':'Pickup (same day)';
     const msg=`${C.order_greeting}\n${lines().join('\n')}\nSubtotal: ${money(total())}\n${feeText()}\nTotal: ${money(total()+fee())}\n\nOrder type: ${type}\nName: ${v('name')}\nPhone: ${v('phone')}\n${m==='delivery'?'Address: '+v('address')+'\n':''}Notes: ${v('notes')||'-'}`;
     const url=`https://wa.me/${C.whatsapp}?text=${encodeURIComponent(msg)}`;
+
+    /* ---- log the order to the Google Sheet (never blocks WhatsApp) ---- */
+    if(C.orders_sheet_url){
+      try{
+        fetch(C.orders_sheet_url,{
+          method:'POST',mode:'no-cors',keepalive:true,
+          headers:{'Content-Type':'text/plain'},
+          body:JSON.stringify({
+            secret:C.orders_secret||'',
+            name:v('name'),phone:v('phone'),type,
+            address:m==='delivery'?v('address'):'',
+            items:lines().map(l=>l.slice(2)).join('; '),
+            subtotal:total(),fee:fee(),total:total()+fee(),
+            notes:v('notes')
+          })
+        }).catch(()=>{});
+      }catch(err){}
+    }
+
     if(!window.open(url,'_blank'))location.href=url;
-    dlg.close();
+    $('waAgain').href=url;
+    $('form').hidden=true;
+    $('thanks').hidden=false;
+    /* clear the cart */
+    qty.fill(0);
+    qty.forEach((_,i)=>{$('q'+i).textContent=0});
+    update();
   });
   $('fHours').innerHTML=((C.footer_info&&C.footer_info.hours)||[]).map(esc).join('<br>');
   $('fWa').href='https://wa.me/'+C.whatsapp;$('fWa').textContent='Whatsapp Chat';
