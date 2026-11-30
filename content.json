@@ -3,7 +3,7 @@
   "whatsapp": "923417217769",
   "order_greeting": "Hey! I would like to place an order:",
   "orders_sheet_url": "https://script.google.com/macros/s/AKfycbxnvunDMCWiuNfuXyymXgMfzaNfo1cTNGSoF7KgN1dCDUMDRE5FsgvHNm_L9P9JzA-p/exec",
-  "orders_secret": "change-this-to-a-random-word",
+  "orders_secret": "SECRET",
   "hero": {
     "tagline": "Tangy. Spicy. Made fresh.",
     "title": "Zaiqa",
