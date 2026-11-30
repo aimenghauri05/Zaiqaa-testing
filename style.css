@@ -193,3 +193,6 @@ dialog [hidden]{display:none}
 .pay-list li{padding:.35rem .7rem;background:var(--cream);border:2px solid var(--green);border-radius:12px;font-size:.98rem}
 .info-card .pay-list{margin-top:.8rem}
 .pay[hidden]{display:none}
+.thanks{padding:1.6rem;display:grid;gap:.9rem;position:relative;text-align:center}
+.thanks h3{font:1.8rem "ChunkFive";color:var(--maroon);font-weight:400}
+.thanks .btn{justify-self:center}
