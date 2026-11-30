@@ -2,6 +2,8 @@
   "brand": "ZAIQA",
   "whatsapp": "923417217769",
   "order_greeting": "Hey! I would like to place an order:",
+  "orders_sheet_url": "https://script.google.com/macros/s/AKfycbxnvunDMCWiuNfuXyymXgMfzaNfo1cTNGSoF7KgN1dCDUMDRE5FsgvHNm_L9P9JzA-p/exec",
+  "orders_secret": "change-this-to-a-random-word",
   "hero": {
     "tagline": "Tangy. Spicy. Made fresh.",
     "title": "Zaiqa",
@@ -32,14 +34,14 @@
       "serves": "1"
     },
     {
-      "name": "Chaar Yaar",
+      "name": "Dost Dish",
       "price": 650,
       "desc": "A shareable vibrant blend of spiced black chickpeas and potatoes, topped with fresh veggies, perfect for a casual group of friends.",
       "image": "images/social_bowl.jpg",
       "serves": "3-4"
     },
     {
-      "name": "Poora Khandaan",
+      "name": "Dawat Bowl",
       "price": 900,
       "desc": "Our signature gourmet black chickpea chaat scaled into a magnificent, high-end catering bowl built for a family gathering.",
       "image": "images/family_bowl.jpg",
@@ -50,7 +52,7 @@
   "steps": [
     "Pick your items from the menu",
     "Fill in your details and tap Order now",
-    "We confirm on WhatsApp and deliver"
+    "We confirm on WhatsApp"
   ],
   "info": {
     "title": "Delivery, Pickup , Rush orders & Payment",
@@ -65,17 +67,17 @@
       },
       {
         "heading": "Rush orders",
-        "text": "We are taking rush orders for Chaar Yaar and Poora Khandaan (you can add a Solo Chaska to the same order). Rush charges: 150/-. We will not be delivering rush orders. They must be picked up."
+        "text": "We are taking rush orders for Dost Dish and Dawat Bowl (you can add a Solo Chaska to the same order). Rush charges: 150/-. We will not be delivering rush orders. They must be picked up."
       },
       {
         "heading": "Advance payment",
-        "text": "All orders will be processed after confirming Advance Payment only. Pay by any of these, then send the screenshot on WhatsApp:",
+        "text": "All orders will be processed after confirming Advance Payment only. Pay by following method, then send the screenshot on WhatsApp:",
         "show_methods": true
       }
     ]
   },
   "payment_methods": [
-    "Easypaisa: 0341 7217769 (Aimen)"
+    "JazzCash 0324-8434743 (Aimen)"
   ],
   "events": {
     "title": "Bring the chaat to your party",
@@ -109,6 +111,6 @@
     "fee": 20,
     "free_from": 500,
     "rush_fee": 150,
-    "rush_items": ["Chaar Yaar", "Poora Khandaan"]
+    "rush_items": ["Dost Dish", "Dawat Bowl"]
   }
 }
